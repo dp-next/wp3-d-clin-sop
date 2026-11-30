@@ -6,7 +6,7 @@ DXA (dual-energy X-ray absorptiometry) er en røntgenbaseret metode til måling 
 
 ## Anvendelsesområde
 
-- Undersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene DXA-scanneren.
+-  DXA-scanneren.
 - Alle deltagere får foretaget DXA-scanning ved Visit 1.
 
 ## Udstyr og forberedelse

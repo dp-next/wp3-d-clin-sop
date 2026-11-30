@@ -1,0 +1,73 @@
+# EKG {#sec-ecg}
+
+## Baggrund
+
+At foretage en optagelse af hjertets elektriske impulser. Dette gøres ved at de elektriske signaler fra hjertet registreres på kroppens overflade, og optages gennem 10 elektroder, som er forbundet med EKG-apparatet via ledninger.
+
+Fire af elektroderne er forbundet til hver sin ekstremitet (håndled og ankler), mens seks andre placeres på brystkassen i et bestemt mønster (se tegning). God elektrisk kontakt mellem elektroderne og huden er afgørende for kvaliteten af EKG´et.
+
+## Anvendelsesområde
+
+- Undersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene ekg-apparatet.
+- Alle deltagere får foretaget et ekg ved visit 1.
+
+## Udstyr og forberedelse
+
+## Sikkerhed
+
+Projektpersonale laver en overordnet vurdering af EKG’et og krydser af i REDCap om det umiddelbart vurderes normalt eller abnormt. Ved abnorm vurdering kontaktes læge ved
+behov/tvivl. Såfremt EKG’et umiddelbart vurderes OK på undersøgelsesdagen, kan
+detaljeret analyse iflg. eCRF laves ved senere lejlighed.
+
+## Data
+
+EKG
+
+## Instruktioner
+
+Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. Patienten skal ligge helt stille og afslappet, mens EKG´et bliver taget. Et korrekt EKG kræver, at de forskellige ekstremitetselektroder er placeret korrekt, og i korrekt rækkefølge.
+
+## Procedure
+
+1.  Forberedelse
+    1.  Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden
+    2.  Elektroder placeres jf. billeder under referencer
+        1.  **Prækordialafledning**
+
+            V1 (rød) i 4. interkostalrum (ribbens mellemrum) lige til højre for sternum
+
+            V2 (gul) i 4. interkostalrum lige til venstre for sternum
+
+            V3 (grøn) Over 5 costa, midt imellem V2 og V4
+
+            V4 (brun) i 5. interkostalrum i midt klavikulærlinje, lige under venstre mamma (papillen)
+
+            V5 (sort) i 5. interkostalrum i forreste aksillærlinje i samme højde som V4
+
+            V6 (lilla) i 5. interkostalrum i midterste aksillærlinje i samme højde som V4
+
+        2.  **Ekstremitetselektroderne**
+
+            Rød elektrode: Højre håndled
+
+            Gul elektrode: Venstre håndled
+
+            Grøn elektrode: Venstre fod
+
+            Sort elektrode: Højre fod
+
+            1.  I princippet kan ekstremitetselektroderne placeres overalt på arme og ben, men farvens placering er vigtigt. I tilfælde af amputationer, sættes elektroderne så langt ude/nede på ekstremiteterne som muligt, og overfor hinanden.
+2.  Udførelse
+    1.  Når der er godt signal til alle elektroder foretages optagelsen af ekg'et.
+3.  Afslutning
+    1.  EKG'et sendes til journalen.
+        1.  Er dette ikke muligt, printes det ud og lægges i CRF'en.
+    2.  Billede af EKG’et uploades fra journalen til eCRF i REDCap under ”EKG” (et felt til side 1 (I, II, III, aVR, aVL, aVF) og side 2 (V1-V6)). Når EKG’et er uploaded i REDCap markeres Form Status som ”Unverified” (gul) indtil analyse er indtastet, hvorefter Form Status ændres til ”Complete”
+        (grøn).
+    3.  Alle data noteres i eCRF´en efter indtastningsmuligheder af investigator eller delegeret assistent.
+
+## Referencer
+
+![](images/paste-5.png)
+
+![](images/paste-4.png)

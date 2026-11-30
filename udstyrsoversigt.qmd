@@ -46,6 +46,13 @@
 - **Udstyr:** 1x DXA-scanner
 - **Lokation (Aarhus):**
 
+## EKG
+
+- **Dataindsamlingsmetode:** EKG
+- **Udstyr:** 1x EKG-vogn, 10x elektroder
+- **Lokation (Alle centre):**
+
+
 ## Leverstatus; steatose og fibrose
 
 - **Dataindsamlingsmetode:** Transient elastografi (fx FibroScan)
