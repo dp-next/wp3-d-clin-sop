@@ -1,4 +1,4 @@
-# Autonom funktion i DP-Next-projektet {#sec-autonomfunction}
+# Autonom funktion {#sec-autonomfunction}
 
 ## Baggrund
 
