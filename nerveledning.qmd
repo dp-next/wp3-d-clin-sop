@@ -1,4 +1,4 @@
-# Nerveledning i DP-Next-projektet {#sec-nerveledning}
+# Nerveledning {#sec-nerveledning}
 
 ## Baggrund
 
