@@ -1,4 +1,4 @@
-# Udlevering af Garmin-ur i DP-Next-projektet {#sec-garmin}
+# Udlevering af Garmin-ur {#sec-garmin}
 
 ## Baggrund
 
