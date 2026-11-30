@@ -13,11 +13,12 @@ Fire af elektroderne er forbundet til hver sin ekstremitet (håndled og ankler),
 
 ## Udstyr og forberedelse
 
+- Udstyr: 1x EKG-vogn
+- 10x elektroder
+
 ## Sikkerhed
 
-Projektpersonale laver en overordnet vurdering af EKG’et og krydser af i REDCap om det umiddelbart vurderes normalt eller abnormt. Ved abnorm vurdering kontaktes læge ved
-behov/tvivl. Såfremt EKG’et umiddelbart vurderes OK på undersøgelsesdagen, kan
-detaljeret analyse iflg. eCRF laves ved senere lejlighed.
+Projektpersonale laver en overordnet vurdering af EKG’et og krydser af i REDCap om det umiddelbart vurderes normalt eller abnormt. Ved abnorm vurdering kontaktes læge ved behov/tvivl. Såfremt EKG’et umiddelbart vurderes OK på undersøgelsesdagen, kan detaljeret analyse iflg. eCRF laves ved senere lejlighed.
 
 ## Data
 
@@ -57,13 +58,13 @@ Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. P
             Sort elektrode: Højre fod
 
             1.  I princippet kan ekstremitetselektroderne placeres overalt på arme og ben, men farvens placering er vigtigt. I tilfælde af amputationer, sættes elektroderne så langt ude/nede på ekstremiteterne som muligt, og overfor hinanden.
+            
 2.  Udførelse
     1.  Når der er godt signal til alle elektroder foretages optagelsen af ekg'et.
 3.  Afslutning
     1.  EKG'et sendes til journalen.
         1.  Er dette ikke muligt, printes det ud og lægges i CRF'en.
-    2.  Billede af EKG’et uploades fra journalen til eCRF i REDCap under ”EKG” (et felt til side 1 (I, II, III, aVR, aVL, aVF) og side 2 (V1-V6)). Når EKG’et er uploaded i REDCap markeres Form Status som ”Unverified” (gul) indtil analyse er indtastet, hvorefter Form Status ændres til ”Complete”
-        (grøn).
+    2.  Billede af EKG’et uploades fra journalen til eCRF i REDCap under ”EKG” (et felt til side 1 (I, II, III, aVR, aVL, aVF) og side 2 (V1-V6)). Når EKG’et er uploaded i REDCap markeres Form Status som ”Unverified” (gul) indtil analyse er indtastet, hvorefter Form Status ændres til ”Complete” (grøn).
     3.  Alle data noteres i eCRF´en efter indtastningsmuligheder af investigator eller delegeret assistent.
 
 ## Referencer
