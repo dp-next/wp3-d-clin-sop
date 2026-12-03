@@ -69,6 +69,6 @@ Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. P
 
 ## Referencer
 
-![](images/paste-5.png)
+![](images/ekgpaste-5.png)
 
-![](images/paste-4.png)
+![](images/ekgpaste-4.png)
