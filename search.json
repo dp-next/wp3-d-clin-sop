@@ -198,11 +198,22 @@
     ]
   },
   {
+    "objectID": "udstyrsoversigt.html#ekg",
+    "href": "udstyrsoversigt.html#ekg",
+    "title": "3  Udstyrsoversigt",
+    "section": "3.8 EKG",
+    "text": "3.8 EKG\n\nDataindsamlingsmetode: EKG\nUdstyr: 1x EKG-vogn, 10x elektroder\nLokation (Alle centre):",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
+    ]
+  },
+  {
     "objectID": "udstyrsoversigt.html#leverstatus-steatose-og-fibrose",
     "href": "udstyrsoversigt.html#leverstatus-steatose-og-fibrose",
     "title": "3  Udstyrsoversigt",
-    "section": "3.8 Leverstatus; steatose og fibrose",
-    "text": "3.8 Leverstatus; steatose og fibrose\n\nDataindsamlingsmetode: Transient elastografi (fx FibroScan)\nUdstyr: 1x FibroScan-apparat\nLokation (Aarhus):",
+    "section": "3.9 Leverstatus; steatose og fibrose",
+    "text": "3.9 Leverstatus; steatose og fibrose\n\nDataindsamlingsmetode: Transient elastografi (fx FibroScan)\nUdstyr: 1x FibroScan-apparat\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -212,8 +223,8 @@
     "objectID": "udstyrsoversigt.html#funktionsevne-og-motorisk-funktion",
     "href": "udstyrsoversigt.html#funktionsevne-og-motorisk-funktion",
     "title": "3  Udstyrsoversigt",
-    "section": "3.9 Funktionsevne og motorisk funktion",
-    "text": "3.9 Funktionsevne og motorisk funktion\n\nDataindsamlingsmetode: 30-sekunders rejse-sætte-sig-test, håndgrebsstyrke, ét-bens balancetest, finger tapping-test\nUdstyr:\n\n30-sekunders rejse-sætte-sig-test:\n\n1x stol uden armlæn\n1x stopur\n\nHåndtrykskraft\n\n1x håndholdt dynamometer\n1x stol\n\nÉt-bens balancetest\n\n1x stopur\n\nFinger tapping-test\n\nstopur\nstol\nbord\n\n\nLokation (Aarhus):",
+    "section": "3.10 Funktionsevne og motorisk funktion",
+    "text": "3.10 Funktionsevne og motorisk funktion\n\nDataindsamlingsmetode: 30-sekunders rejse-sætte-sig-test, håndgrebsstyrke, ét-bens balancetest, finger tapping-test\nUdstyr:\n\n30-sekunders rejse-sætte-sig-test:\n\n1x stol uden armlæn\n1x stopur\n\nHåndtrykskraft\n\n1x håndholdt dynamometer\n1x stol\n\nÉt-bens balancetest\n\n1x stopur\n\nFinger tapping-test\n\nstopur\nstol\nbord\n\n\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -223,8 +234,8 @@
     "objectID": "udstyrsoversigt.html#dynamiske-glukosemålinger",
     "href": "udstyrsoversigt.html#dynamiske-glukosemålinger",
     "title": "3  Udstyrsoversigt",
-    "section": "3.10 Dynamiske glukosemålinger",
-    "text": "3.10 Dynamiske glukosemålinger\n\nDataindsamlingsmetode: 4-punkts oral glukosetolerancetest (OGTT) med blodprøver ved 0, 30, 60 og 120 minutter.\nUdstyr:\n\n1x 75 gram vandfri glukose opløst i vand\n4x grå blodprøveglas ()\n\nLokation (Aarhus):",
+    "section": "3.11 Dynamiske glukosemålinger",
+    "text": "3.11 Dynamiske glukosemålinger\n\nDataindsamlingsmetode: 4-punkts oral glukosetolerancetest (OGTT) med blodprøver ved 0, 30, 60 og 120 minutter.\nUdstyr:\n\n1x 75 gram vandfri glukose opløst i vand\n4x grå blodprøveglas ()\n\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -234,8 +245,8 @@
     "objectID": "udstyrsoversigt.html#subjektivt-vurderet-søvnkvalitet",
     "href": "udstyrsoversigt.html#subjektivt-vurderet-søvnkvalitet",
     "title": "3  Udstyrsoversigt",
-    "section": "3.11 Subjektivt vurderet søvnkvalitet",
-    "text": "3.11 Subjektivt vurderet søvnkvalitet\n\nDataindsamlingsmetode: PSQI-spørgeskema\nUdstyr: 1x udskrevet version af Pittsburgh Sleep Quality Index (PSQI)-spørgeskemaet\nLokation (Aarhus):",
+    "section": "3.12 Subjektivt vurderet søvnkvalitet",
+    "text": "3.12 Subjektivt vurderet søvnkvalitet\n\nDataindsamlingsmetode: PSQI-spørgeskema\nUdstyr: 1x udskrevet version af Pittsburgh Sleep Quality Index (PSQI)-spørgeskemaet\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -245,8 +256,8 @@
     "objectID": "udstyrsoversigt.html#mundhelbredsrelateret-livskvalitet",
     "href": "udstyrsoversigt.html#mundhelbredsrelateret-livskvalitet",
     "title": "3  Udstyrsoversigt",
-    "section": "3.12 Mundhelbredsrelateret livskvalitet",
-    "text": "3.12 Mundhelbredsrelateret livskvalitet\n\nDataindsamlingsmetode: OHIP-14-spørgeskema\nUdstyr: 1x udskrevet version af Oral Health Impact Profile–14 (OHIP-14)-spørgeskemaet\nLokation (Aarhus):",
+    "section": "3.13 Mundhelbredsrelateret livskvalitet",
+    "text": "3.13 Mundhelbredsrelateret livskvalitet\n\nDataindsamlingsmetode: OHIP-14-spørgeskema\nUdstyr: 1x udskrevet version af Oral Health Impact Profile–14 (OHIP-14)-spørgeskemaet\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -256,8 +267,8 @@
     "objectID": "udstyrsoversigt.html#autonome-symptomer",
     "href": "udstyrsoversigt.html#autonome-symptomer",
     "title": "3  Udstyrsoversigt",
-    "section": "3.13 Autonome symptomer",
-    "text": "3.13 Autonome symptomer\n\nDataindsamlingsmetode: COMPASS-31-spørgeskema\nUdstyr: 1x udskrevet version af COMPASS-31-spørgeskemaet\nLokation (Aarhus):",
+    "section": "3.14 Autonome symptomer",
+    "text": "3.14 Autonome symptomer\n\nDataindsamlingsmetode: COMPASS-31-spørgeskema\nUdstyr: 1x udskrevet version af COMPASS-31-spørgeskemaet\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -267,8 +278,8 @@
     "objectID": "udstyrsoversigt.html#kronotype",
     "href": "udstyrsoversigt.html#kronotype",
     "title": "3  Udstyrsoversigt",
-    "section": "3.14 Kronotype",
-    "text": "3.14 Kronotype\n\nDataindsamlingsmetode: MEQ-spørgeskema\nUdstyr: 1x udskrevet version af Morningness–Eveningness Questionnaire (MEQ)-spørgeskemaet\nLokation (Aarhus):",
+    "section": "3.15 Kronotype",
+    "text": "3.15 Kronotype\n\nDataindsamlingsmetode: MEQ-spørgeskema\nUdstyr: 1x udskrevet version af Morningness–Eveningness Questionnaire (MEQ)-spørgeskemaet\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -278,8 +289,8 @@
     "objectID": "udstyrsoversigt.html#spiseadfærd",
     "href": "udstyrsoversigt.html#spiseadfærd",
     "title": "3  Udstyrsoversigt",
-    "section": "3.15 Spiseadfærd",
-    "text": "3.15 Spiseadfærd\n\nDataindsamlingsmetode: AEBQ-spørgeskema\nUdstyr: 1x udskrevet version af Adult Eating Behaviour Questionnaire (AEBQ)-spørgeskemaet\nLokation (Aarhus):",
+    "section": "3.16 Spiseadfærd",
+    "text": "3.16 Spiseadfærd\n\nDataindsamlingsmetode: AEBQ-spørgeskema\nUdstyr: 1x udskrevet version af Adult Eating Behaviour Questionnaire (AEBQ)-spørgeskemaet\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -289,8 +300,8 @@
     "objectID": "udstyrsoversigt.html#kontinuerlig-glukosemåling",
     "href": "udstyrsoversigt.html#kontinuerlig-glukosemåling",
     "title": "3  Udstyrsoversigt",
-    "section": "3.16 Kontinuerlig glukosemåling",
-    "text": "3.16 Kontinuerlig glukosemåling\n\nDataindsamlingsmetode: Blindet CGM-sensor (fx FreeStyle Libre)\nUdstyr:\n\n1x FreeStyle Libre 3-sensor\n1x FreeStyle Libre 3-læser\n1x barbermaskine til hårfjerning\n1x barrierespray til forebyggelse af hudirritation\n1x kinesiotape, så CGM’en ikke falder af\n\nLokation (Aarhus):",
+    "section": "3.17 Kontinuerlig glukosemåling",
+    "text": "3.17 Kontinuerlig glukosemåling\n\nDataindsamlingsmetode: Blindet CGM-sensor (fx FreeStyle Libre)\nUdstyr:\n\n1x FreeStyle Libre 3-sensor\n1x FreeStyle Libre 3-læser\n1x barbermaskine til hårfjerning\n1x barrierespray til forebyggelse af hudirritation\n1x kinesiotape, så CGM’en ikke falder af\n\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -300,8 +311,8 @@
     "objectID": "udstyrsoversigt.html#stemmekarakteristika",
     "href": "udstyrsoversigt.html#stemmekarakteristika",
     "title": "3  Udstyrsoversigt",
-    "section": "3.17 Stemmekarakteristika",
-    "text": "3.17 Stemmekarakteristika\n\nDataindsamlingsmetode: Standardiseret stemmeoptagelse\nUdstyr: 1x mutebox (eller tilsvarende støjsvagt rum)\nMikrofonudstyr\nBord og Stol\nLokation (Aarhus):",
+    "section": "3.18 Stemmekarakteristika",
+    "text": "3.18 Stemmekarakteristika\n\nDataindsamlingsmetode: Standardiseret stemmeoptagelse\nUdstyr: 1x mutebox (eller tilsvarende støjsvagt rum)\nMikrofonudstyr\nBord og Stol\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -311,8 +322,8 @@
     "objectID": "udstyrsoversigt.html#autonom-funktion",
     "href": "udstyrsoversigt.html#autonom-funktion",
     "title": "3  Udstyrsoversigt",
-    "section": "3.18 Autonom funktion",
-    "text": "3.18 Autonom funktion\n\nDataindsamlingsmetode: Vagus™ enkeltafledning EKG-vurdering\nUdstyr:\n\n1x håndholdt Vagus™-apparat\n1x undersøgelsesbriks\n1x engangsmundstykke\n\nLokation (RN):",
+    "section": "3.19 Autonom funktion",
+    "text": "3.19 Autonom funktion\n\nDataindsamlingsmetode: Vagus™ enkeltafledning EKG-vurdering\nUdstyr:\n\n1x håndholdt Vagus™-apparat\n1x undersøgelsesbriks\n1x engangsmundstykke\n\nLokation (RN):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -322,8 +333,8 @@
     "objectID": "udstyrsoversigt.html#vibrationsperceptionstærskel",
     "href": "udstyrsoversigt.html#vibrationsperceptionstærskel",
     "title": "3  Udstyrsoversigt",
-    "section": "3.19 Vibrationsperceptionstærskel",
-    "text": "3.19 Vibrationsperceptionstærskel\n\nDataindsamlingsmetode: Biothesiometri\nUdstyr:\n\n1x biothesiometer\n1x undersøgelsesbriks\n\nLokation (Aalborg):",
+    "section": "3.20 Vibrationsperceptionstærskel",
+    "text": "3.20 Vibrationsperceptionstærskel\n\nDataindsamlingsmetode: Biothesiometri\nUdstyr:\n\n1x biothesiometer\n1x undersøgelsesbriks\n\nLokation (Aalborg):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -333,8 +344,8 @@
     "objectID": "udstyrsoversigt.html#nerveledning",
     "href": "udstyrsoversigt.html#nerveledning",
     "title": "3  Udstyrsoversigt",
-    "section": "3.20 Nerveledning",
-    "text": "3.20 Nerveledning\n\nDataindsamlingsmetode: Nerveledningshastighed\nUdstyr:\n\n1x ethanolservietter\n1x elektrodegel/“Sigma gel”\n1x engangselektroder/biosensor\n1x apparat til nerveledningsundersøgelse/DPNCheck\n1x undersøgelsesbriks\n\nLokation (Aalborg):",
+    "section": "3.21 Nerveledning",
+    "text": "3.21 Nerveledning\n\nDataindsamlingsmetode: Nerveledningshastighed\nUdstyr:\n\n1x ethanolservietter\n1x elektrodegel/“Sigma gel”\n1x engangselektroder/biosensor\n1x apparat til nerveledningsundersøgelse/DPNCheck\n1x undersøgelsesbriks\n\nLokation (Aalborg):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -344,8 +355,8 @@
     "objectID": "udstyrsoversigt.html#sensorisk-funktion",
     "href": "udstyrsoversigt.html#sensorisk-funktion",
     "title": "3  Udstyrsoversigt",
-    "section": "3.21 Sensorisk funktion",
-    "text": "3.21 Sensorisk funktion\n\nDataindsamlingsmetode: Perception threshold tracking\nUdstyr:\nSpritswabs til rengøring af huden.\n1x Digitimer DS5 (eller tilsvarende) til måling af tærskelværdier.\n1x PC\n1x elektrodegel.\n1x pladeelektrode/patch elektrode.\n1x pin-elektrode.\n1x undersøgelsesbriks\nLokation (Aalborg):",
+    "section": "3.22 Sensorisk funktion",
+    "text": "3.22 Sensorisk funktion\n\nDataindsamlingsmetode: Perception threshold tracking\nUdstyr:\nSpritswabs til rengøring af huden.\n1x Digitimer DS5 (eller tilsvarende) til måling af tærskelværdier.\n1x PC\n1x elektrodegel.\n1x pladeelektrode/patch elektrode.\n1x pin-elektrode.\n1x undersøgelsesbriks\nLokation (Aalborg):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -355,8 +366,8 @@
     "objectID": "udstyrsoversigt.html#kost",
     "href": "udstyrsoversigt.html#kost",
     "title": "3  Udstyrsoversigt",
-    "section": "3.22 Kost",
-    "text": "3.22 Kost\n\nDataindsamlingsmetode: Selvrapporteret 3-dages kostdagbog\nUdstyr: \nLokation (Aarhus):",
+    "section": "3.23 Kost",
+    "text": "3.23 Kost\n\nDataindsamlingsmetode: Selvrapporteret 3-dages kostdagbog\nUdstyr: \nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -366,8 +377,8 @@
     "objectID": "udstyrsoversigt.html#blodprøver",
     "href": "udstyrsoversigt.html#blodprøver",
     "title": "3  Udstyrsoversigt",
-    "section": "3.23 Blodprøver",
-    "text": "3.23 Blodprøver\n\nDataindsamlingsmetode: Fastende- og OGTT-blodprøver\nUdstyr:  \nLokation (Aarhus):",
+    "section": "3.24 Blodprøver",
+    "text": "3.24 Blodprøver\n\nDataindsamlingsmetode: Fastende- og OGTT-blodprøver\nUdstyr:  \nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -377,8 +388,8 @@
     "objectID": "udstyrsoversigt.html#afføringsprøver",
     "href": "udstyrsoversigt.html#afføringsprøver",
     "title": "3  Udstyrsoversigt",
-    "section": "3.24 Afføringsprøver",
-    "text": "3.24 Afføringsprøver\n\nDataindsamlingsmetode: Standardiseret afføringsindsamling i hjemmet\nUdstyr:\n\n1x opsamlingspose\n2x opsamlingsrør med brun hætte og integreret ske\n2x transportbeholdere\n1x plastikpose\nEngangshandsker\nDesinfektionsservietter\n1x vandfast marker\n1x udskrevet brugervejledning (‘Brugervejledning – Afføringsprøve’ / EasySampler-vejledning: https://imagecache.nomeco.dk/mud/222527) \n\nLokation (Aarhus):",
+    "section": "3.25 Afføringsprøver",
+    "text": "3.25 Afføringsprøver\n\nDataindsamlingsmetode: Standardiseret afføringsindsamling i hjemmet\nUdstyr:\n\n1x opsamlingspose\n2x opsamlingsrør med brun hætte og integreret ske\n2x transportbeholdere\n1x plastikpose\nEngangshandsker\nDesinfektionsservietter\n1x vandfast marker\n1x udskrevet brugervejledning (‘Brugervejledning – Afføringsprøve’ / EasySampler-vejledning: https://imagecache.nomeco.dk/mud/222527) \n\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -388,8 +399,8 @@
     "objectID": "udstyrsoversigt.html#spytprøve",
     "href": "udstyrsoversigt.html#spytprøve",
     "title": "3  Udstyrsoversigt",
-    "section": "3.25 Spytprøve",
-    "text": "3.25 Spytprøve\n\nDataindsamlingsmetode: Standardiseret spytindsamling\nUdstyr:\n\n1 gram tyggegummibase\n1x medicinbæger\n1x 4,5 ml cryorør\n2x 1,8 ml cryorør\nRNAlater-reagens (AM7021) findes i \nFlydende kvælstof (til snapfrysning) \n\nLokation (Aarhus):",
+    "section": "3.26 Spytprøve",
+    "text": "3.26 Spytprøve\n\nDataindsamlingsmetode: Standardiseret spytindsamling\nUdstyr:\n\n1 gram tyggegummibase\n1x medicinbæger\n1x 4,5 ml cryorør\n2x 1,8 ml cryorør\nRNAlater-reagens (AM7021) findes i \nFlydende kvælstof (til snapfrysning) \n\nLokation (Aarhus):",
     "crumbs": [
       "Sektioner",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Udstyrsoversigt</span>"
@@ -1397,113 +1408,201 @@
     ]
   },
   {
-    "objectID": "dxa-scanning.html",
-    "href": "dxa-scanning.html",
-    "title": "13  DXA-scanning",
+    "objectID": "ekg.html",
+    "href": "ekg.html",
+    "title": "13  EKG",
     "section": "",
-    "text": "13.1 Baggrund\nDXA (dual-energy X-ray absorptiometry) er en røntgenbaseret metode til måling af kropssammensætning; fedtmasse, fedtfri masse og knoglemineraltæthed.",
+    "text": "13.1 Baggrund\nAt foretage en optagelse af hjertets elektriske impulser. Dette gøres ved at de elektriske signaler fra hjertet registreres på kroppens overflade, og optages gennem 10 elektroder, som er forbundet med EKG-apparatet via ledninger.\nFire af elektroderne er forbundet til hver sin ekstremitet (håndled og ankler), mens seks andre placeres på brystkassen i et bestemt mønster (se tegning). God elektrisk kontakt mellem elektroderne og huden er afgørende for kvaliteten af EKG´et.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#anvendelsesområde",
+    "href": "ekg.html#anvendelsesområde",
+    "title": "13  EKG",
+    "section": "13.2 Anvendelsesområde",
+    "text": "13.2 Anvendelsesområde\n\nUndersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene ekg-apparatet.\nAlle deltagere får foretaget et ekg ved visit 1.",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#udstyr-og-forberedelse",
+    "href": "ekg.html#udstyr-og-forberedelse",
+    "title": "13  EKG",
+    "section": "13.3 Udstyr og forberedelse",
+    "text": "13.3 Udstyr og forberedelse\n\nUdstyr: 1x EKG-vogn\n10x elektroder",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#sikkerhed",
+    "href": "ekg.html#sikkerhed",
+    "title": "13  EKG",
+    "section": "13.4 Sikkerhed",
+    "text": "13.4 Sikkerhed\nProjektpersonale laver en overordnet vurdering af EKG’et og krydser af i REDCap om det umiddelbart vurderes normalt eller abnormt. Ved abnorm vurdering kontaktes læge ved behov/tvivl. Såfremt EKG’et umiddelbart vurderes OK på undersøgelsesdagen, kan detaljeret analyse iflg. eCRF laves ved senere lejlighed.",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#data",
+    "href": "ekg.html#data",
+    "title": "13  EKG",
+    "section": "13.5 Data",
+    "text": "13.5 Data\nEKG",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#instruktioner",
+    "href": "ekg.html#instruktioner",
+    "title": "13  EKG",
+    "section": "13.6 Instruktioner",
+    "text": "13.6 Instruktioner\nPatienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. Patienten skal ligge helt stille og afslappet, mens EKG´et bliver taget. Et korrekt EKG kræver, at de forskellige ekstremitetselektroder er placeret korrekt, og i korrekt rækkefølge.",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#procedure",
+    "href": "ekg.html#procedure",
+    "title": "13  EKG",
+    "section": "13.7 Procedure",
+    "text": "13.7 Procedure\n\nForberedelse\n\nPatienten skal ligge næsten helt fladt på ryggen med armene ned langs siden\nElektroder placeres jf. billeder under referencer\n\nPrækordialafledning\nV1 (rød) i 4. interkostalrum (ribbens mellemrum) lige til højre for sternum\nV2 (gul) i 4. interkostalrum lige til venstre for sternum\nV3 (grøn) Over 5 costa, midt imellem V2 og V4\nV4 (brun) i 5. interkostalrum i midt klavikulærlinje, lige under venstre mamma (papillen)\nV5 (sort) i 5. interkostalrum i forreste aksillærlinje i samme højde som V4\nV6 (lilla) i 5. interkostalrum i midterste aksillærlinje i samme højde som V4\nEkstremitetselektroderne\nRød elektrode: Højre håndled\nGul elektrode: Venstre håndled\nGrøn elektrode: Venstre fod\nSort elektrode: Højre fod\n\nI princippet kan ekstremitetselektroderne placeres overalt på arme og ben, men farvens placering er vigtigt. I tilfælde af amputationer, sættes elektroderne så langt ude/nede på ekstremiteterne som muligt, og overfor hinanden.\n\n\n\nUdførelse\n\nNår der er godt signal til alle elektroder foretages optagelsen af ekg’et.\n\nAfslutning\n\nEKG’et sendes til journalen.\n\nEr dette ikke muligt, printes det ud og lægges i CRF’en.\n\nBillede af EKG’et uploades fra journalen til eCRF i REDCap under ”EKG” (et felt til side 1 (I, II, III, aVR, aVL, aVF) og side 2 (V1-V6)). Når EKG’et er uploaded i REDCap markeres Form Status som ”Unverified” (gul) indtil analyse er indtastet, hvorefter Form Status ændres til ”Complete” (grøn).\nAlle data noteres i eCRF´en efter indtastningsmuligheder af investigator eller delegeret assistent.",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "ekg.html#referencer",
+    "href": "ekg.html#referencer",
+    "title": "13  EKG",
+    "section": "13.8 Referencer",
+    "text": "13.8 Referencer",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>EKG</span>"
+    ]
+  },
+  {
+    "objectID": "dxa-scanning.html",
+    "href": "dxa-scanning.html",
+    "title": "14  DXA-scanning",
+    "section": "",
+    "text": "14.1 Baggrund\nDXA (dual-energy X-ray absorptiometry) er en røntgenbaseret metode til måling af kropssammensætning; fedtmasse, fedtfri masse og knoglemineraltæthed.",
+    "crumbs": [
+      "Sektioner",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#anvendelsesområde",
     "href": "dxa-scanning.html#anvendelsesområde",
-    "title": "13  DXA-scanning",
-    "section": "13.2 Anvendelsesområde",
-    "text": "13.2 Anvendelsesområde\n\nUndersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene DXA-scanneren.\nAlle deltagere får foretaget DXA-scanning ved Visit 1.",
+    "title": "14  DXA-scanning",
+    "section": "14.2 Anvendelsesområde",
+    "text": "14.2 Anvendelsesområde\n\nUndersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene DXA-scanneren.\nAlle deltagere får foretaget DXA-scanning ved Visit 1.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#udstyr-og-forberedelse",
     "href": "dxa-scanning.html#udstyr-og-forberedelse",
-    "title": "13  DXA-scanning",
-    "section": "13.3 Udstyr og forberedelse",
-    "text": "13.3 Udstyr og forberedelse\n\nDXA-scanner. \nVægt og højdemåler. \nDesinfektionsservietter til aftørring af leje.\nTest scannerens nødstop, og kontrollér at røntgen- og shutter-lamper er slukket, og at skærmen viser, at nødstoppet er aktiveret.\nKontrollér, at advarselsskiltet uden for scannerrummet fungerer og lyser, når scanning pågår.\nUdfør kalibrering/kvalitetskontrol før den første deltager scannes.",
+    "title": "14  DXA-scanning",
+    "section": "14.3 Udstyr og forberedelse",
+    "text": "14.3 Udstyr og forberedelse\n\nDXA-scanner. \nVægt og højdemåler. \nDesinfektionsservietter til aftørring af leje.\nTest scannerens nødstop, og kontrollér at røntgen- og shutter-lamper er slukket, og at skærmen viser, at nødstoppet er aktiveret.\nKontrollér, at advarselsskiltet uden for scannerrummet fungerer og lyser, når scanning pågår.\nUdfør kalibrering/kvalitetskontrol før den første deltager scannes.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#sikkerhed",
     "href": "dxa-scanning.html#sikkerhed",
-    "title": "13  DXA-scanning",
-    "section": "13.4 Sikkerhed",
-    "text": "13.4 Sikkerhed\n\nDXA anvender ioniserende stråling i lav dosis. Personalet må ikke opholde sig i scannerrummet under scanningen.\nMetal: Smykker, piercinger og tøj med metal kan påvirke scanningen og skal fjernes.\n\nAfbrydelse: Scanningen afbrydes, hvis deltageren er utilpas eller ikke kan ligge stille, eller ved fejl på udstyret. Brug nødstop ved akut behov. Efter scanningen hjælpes deltageren forsigtigt op.",
+    "title": "14  DXA-scanning",
+    "section": "14.4 Sikkerhed",
+    "text": "14.4 Sikkerhed\n\nDXA anvender ioniserende stråling i lav dosis. Personalet må ikke opholde sig i scannerrummet under scanningen.\nMetal: Smykker, piercinger og tøj med metal kan påvirke scanningen og skal fjernes.\n\nAfbrydelse: Scanningen afbrydes, hvis deltageren er utilpas eller ikke kan ligge stille, eller ved fejl på udstyret. Brug nødstop ved akut behov. Efter scanningen hjælpes deltageren forsigtigt op.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#data",
     "href": "dxa-scanning.html#data",
-    "title": "13  DXA-scanning",
-    "section": "13.5 Data",
-    "text": "13.5 Data\nUndersøgelsen genererer scanfiler og kropssammensætningsmål: total og regional fedtmasse, fedtfri masse samt knoglemineraltæthed (BMD) og -indhold (BMC). Scannermodel, softwareversion og QC-status logges for hver scanning.",
+    "title": "14  DXA-scanning",
+    "section": "14.5 Data",
+    "text": "14.5 Data\nUndersøgelsen genererer scanfiler og kropssammensætningsmål: total og regional fedtmasse, fedtfri masse samt knoglemineraltæthed (BMD) og -indhold (BMC). Scannermodel, softwareversion og QC-status logges for hver scanning.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#instruktioner",
     "href": "dxa-scanning.html#instruktioner",
-    "title": "13  DXA-scanning",
-    "section": "13.6 Instruktioner",
-    "text": "13.6 Instruktioner\nDeltageren instrueres i at:\n\nTømme blæren inden scanningen.\nFjerne smykker, tøj med metal og sko.\nLigge stille på ryggen med armene ned langs siden under hele scanningen.\nSige til, hvis vedkommende bliver utilpas.",
+    "title": "14  DXA-scanning",
+    "section": "14.6 Instruktioner",
+    "text": "14.6 Instruktioner\nDeltageren instrueres i at:\n\nTømme blæren inden scanningen.\nFjerne smykker, tøj med metal og sko.\nLigge stille på ryggen med armene ned langs siden under hele scanningen.\nSige til, hvis vedkommende bliver utilpas.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#procedure",
     "href": "dxa-scanning.html#procedure",
-    "title": "13  DXA-scanning",
-    "section": "13.7 Procedure",
-    "text": "13.7 Procedure\n\nForberedelse\n\nGennemfør tjek af udstyr som beskrevet under Udstyr og forberedelse.\nKontrollér deltagerens fødselsdato og deltager-ID.\nBed deltageren tømme blæren og fjerne smykker, metaltøj og sko. Udlevér om nødvendigt en kittel.\nMål og registrér højde og vægt i REDCap. \nBed deltageren lægge sig på scannerbordet i rygleje efter producentens positioneringsanvisning og lejets markeringer: midt på bordet med hovedet inden for scanområdet, kroppen ret, arme langs siden uden at røre kroppen og ben samlet.\n\nUdførelse\n\nVælg måletypen “Total Body”, og kontrollér deltagerens position på bordet. Juster om nødvendigt.\nStart scanningen efter producentens anvisninger. Gå ikke ind i scannerrummet, før scanningen er afsluttet.\nEn helkropsscanning varer ca. 15 minutter, men tiden kan variere mellem scannere.\n\nAfslutning\n\nHjælp deltageren forsigtigt ned fra scannerbordet.\nKontrollér, at scanningen er gennemført og kan analyseres.\nIndtast scanresultaterne i REDCap.\n\ntotale og regionale målinger af\n\nFedtmasse\nFedtfri masse\nKnoglemineraltæthed\nKnoglemineralindhold\n\n\nIndtast scaninformation i REDCap\n\nScannermodel\nSoftwareversion\nStatus for kvalitetskontrol\n\n\nRengør scannerbordet.",
+    "title": "14  DXA-scanning",
+    "section": "14.7 Procedure",
+    "text": "14.7 Procedure\n\nForberedelse\n\nGennemfør tjek af udstyr som beskrevet under Udstyr og forberedelse.\nKontrollér deltagerens fødselsdato og deltager-ID.\nBed deltageren tømme blæren og fjerne smykker, metaltøj og sko. Udlevér om nødvendigt en kittel.\nMål og registrér højde og vægt i REDCap. \nBed deltageren lægge sig på scannerbordet i rygleje efter producentens positioneringsanvisning og lejets markeringer: midt på bordet med hovedet inden for scanområdet, kroppen ret, arme langs siden uden at røre kroppen og ben samlet.\n\nUdførelse\n\nVælg måletypen “Total Body”, og kontrollér deltagerens position på bordet. Juster om nødvendigt.\nStart scanningen efter producentens anvisninger. Gå ikke ind i scannerrummet, før scanningen er afsluttet.\nEn helkropsscanning varer ca. 15 minutter, men tiden kan variere mellem scannere.\n\nAfslutning\n\nHjælp deltageren forsigtigt ned fra scannerbordet.\nKontrollér, at scanningen er gennemført og kan analyseres.\nIndtast scanresultaterne i REDCap.\n\ntotale og regionale målinger af\n\nFedtmasse\nFedtfri masse\nKnoglemineraltæthed\nKnoglemineralindhold\n\n\nIndtast scaninformation i REDCap\n\nScannermodel\nSoftwareversion\nStatus for kvalitetskontrol\n\n\nRengør scannerbordet.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#dokumentation-og-kvalitetskontrol",
     "href": "dxa-scanning.html#dokumentation-og-kvalitetskontrol",
-    "title": "13  DXA-scanning",
-    "section": "13.8 Dokumentation og kvalitetskontrol",
-    "text": "13.8 Dokumentation og kvalitetskontrol\n\nKalibrering/kvalitetskontrol af scanneren dokumenteres efter lokal procedure.\nScannermodel og softwareversion dokumenteres.\nScanresultater og eventuelle bemærkninger registreres i REDCap.\nScanningen kontrolleres for korrekt positionering og artefakter (fx metal) før afslutning.",
+    "title": "14  DXA-scanning",
+    "section": "14.8 Dokumentation og kvalitetskontrol",
+    "text": "14.8 Dokumentation og kvalitetskontrol\n\nKalibrering/kvalitetskontrol af scanneren dokumenteres efter lokal procedure.\nScannermodel og softwareversion dokumenteres.\nScanresultater og eventuelle bemærkninger registreres i REDCap.\nScanningen kontrolleres for korrekt positionering og artefakter (fx metal) før afslutning.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#afvigelser-og-fejl",
     "href": "dxa-scanning.html#afvigelser-og-fejl",
-    "title": "13  DXA-scanning",
-    "section": "13.9 Afvigelser og fejl",
-    "text": "13.9 Afvigelser og fejl\n\nForventet resultat: Gennemført helkropsscanning med korrekt positionering og uden artefakter.\nAfvigelser: Metal ikke fjernet, deltageren flyttede sig, scanningen blev afbrudt eller udstyret fejlede. Dokumentér afvigelsen i REDCap, og gentag kun scanningen, hvis det er foreneligt med strålebeskyttelse og protokol.",
+    "title": "14  DXA-scanning",
+    "section": "14.9 Afvigelser og fejl",
+    "text": "14.9 Afvigelser og fejl\n\nForventet resultat: Gennemført helkropsscanning med korrekt positionering og uden artefakter.\nAfvigelser: Metal ikke fjernet, deltageren flyttede sig, scanningen blev afbrudt eller udstyret fejlede. Dokumentér afvigelsen i REDCap, og gentag kun scanningen, hvis det er foreneligt med strålebeskyttelse og protokol.",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
     "objectID": "dxa-scanning.html#referencer",
     "href": "dxa-scanning.html#referencer",
-    "title": "13  DXA-scanning",
-    "section": "13.10 Referencer",
-    "text": "13.10 Referencer\n\nLightCOM: Standard Operating Procedure for Patient Care – DEXA Scanner, v1, 09.04.2024 (udgangspunkt for denne SOP).",
+    "title": "14  DXA-scanning",
+    "section": "14.10 Referencer",
+    "text": "14.10 Referencer\n\nLightCOM: Standard Operating Procedure for Patient Care – DEXA Scanner, v1, 09.04.2024 (udgangspunkt for denne SOP).",
     "crumbs": [
       "Sektioner",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>DXA-scanning</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>DXA-scanning</span>"
     ]
   },
   {
