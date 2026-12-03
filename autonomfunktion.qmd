@@ -1,4 +1,4 @@
-# Autonom funktion i DP-Next-projektet {#sec-autonomfunction}
+# Autonom funktion {#sec-autonomfunction}
 
 ## Baggrund
 
@@ -8,25 +8,25 @@ Formålet med undersøgelsen er at undersøge for nedsat hjerterytmevariabilitet
 
 ## Anvendelsesområde
 
-- Undersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene Vagusapparatet.
-- Alle deltagere får foretaget undersøgelsen ved Visit 1.
-- Patienten skal være fastende fra midnat før vagus test
-- Patienterne bedes undgå koffein, nikotin og alkohol 8 timer før test.
-- Patienten bedes undgå hård motion 24 timer før.
+-   Undersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene Vagusapparatet.
+-   Alle deltagere får foretaget undersøgelsen ved Visit 1.
+-   Patienten skal være fastende fra midnat før vagus test
+-   Patienterne bedes undgå koffein, nikotin og alkohol 8 timer før test.
+-   Patienten bedes undgå hård motion 24 timer før.
 
 ## Udstyr og forberedelse
 
-- Vagus^TM^
+-   Vagus^TM^
 
-- Valsalva mundstykke
+-   Valsalva mundstykke
 
-- Undersøgelsesbriks
+-   Undersøgelsesbriks
 
 ## Sikkerhed
 
-- Undersøgelsen udføres kun for patienter der er mellem 20 og 80 år, da der ikke findes referenceværdier udenfor dette interval (alle er mellem 40-55 år).
-- Hvis patienten har pacemaker eller atrieflimmer gennemføres undersøgelsen ikke.
-- Hvis patienten er i aktiv laserbehandling for proliferativ renopati gennemføres 4. test VM ikke.
+-   Undersøgelsen udføres kun for patienter der er mellem 20 og 80 år, da der ikke findes referenceværdier udenfor dette interval (alle er mellem 40-55 år).
+-   Hvis patienten har pacemaker eller atrieflimmer gennemføres undersøgelsen ikke.
+-   Hvis patienten er i aktiv laserbehandling for proliferativ renopati gennemføres 4. test VM ikke.
 
 ## Data
 
@@ -45,11 +45,11 @@ Se anvendelsesområde ift. instruktioner forud for undersøgelsen.
 1.  Forberedelse
     1.  Spørg ind til sikkerhedsspørgsmål samt instruktioner
         1.  Der noteres om patienten har
-            1.  Fastet fra midnat før undersøgelsen
+            1.   Fastet fra midnat før undersøgelsen
             2.  Har røget, drukket alkohol eller indtaget koffeinholdige drikke 8 timer før undersøgelsen.
             3.  Hård motion 24 timer før undersøgelse
     2.  Inden undersøgelsen påbegyndes skal patienten vaske hænder og tage evt. ringe af.
-    3.  Patienten skal hvile i 10 minutter på leje inden første måling
+    3.   Patienten skal hvile i 10 minutter på leje inden første måling
     4.  Patienten instrueres i hvordan hænderne skal placeres på Vagus apparatet (se billede under referencer), hvad der skal ske under hver måling (praktisk del), og at patienten ikke må tale eller lave andre bevægelser end instrueret under målingerne.
 2.  Udførelse
     1.  Måling af HR i hvile
@@ -96,42 +96,46 @@ Skift batteri hvis der er \<1/3 tilbage.
 
 ## Afvigelser og fejl
 
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
-| Display                              | Tekst         | Mulig årsag                                             | Anbefaling                                                         |
-+======================================+===============+=========================================================+====================================================================+
-| ![](images/paste-2.png){width="105"} | Ustabile slag | Mulig arytmi                                            | 1.  Hvis resultat \>100, gentag måling. Dog ikke mere end 3 gange. |
-|                                      |               |                                                         | 2.  2\. Lav et standard EKG i amb.                                 |
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
-| ![](images/paste-2.png){width="105"} | Data fejl     | Kvaliteten af data er ikke tilstrækkelig                | 1.Hold arme og hænder i ro\                                        |
-|                                      |               |                                                         | 2. Fugt hænderne\                                                  |
-|                                      |               |                                                         | 3. Gentag måling. Dog ikke mere end 3 gange.\                      |
-|                                      |               |                                                         | ​4. Skift evt. elektroderne                                         |
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
-| ![](images/paste-2.png){width="105"} | Lavt tryk     | Patienten puster ikke ud kraftigt nok under VM målingen | Gentag målingen. Dog ikke mere end 3 gange.                        |
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
-|                                      | Område fejl   | Resultatet ligger udenfor det målbare område            | 1.Gentag målingen. Dog ikke mere end 3 gange\                      |
-|                                      |               |                                                         | ​2.Lav et standard EKG i amb.                                       |
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
-|                                      |               |                                                         |                                                                    |
-+--------------------------------------+---------------+---------------------------------------------------------+--------------------------------------------------------------------+
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
+| Display                              | Tekst       | Mulig årsag                                             | Anbefaling                                                         |
++======================================+=============+=========================================================+====================================================================+
+| ![](images/paste-2.png){width="105"} | Ustabile    | Mulig arytmi                                            | 1.  Hvis resultat \>100, gentag måling. Dog ikke mere end 3 gange. |
+|                                      | slag        |                                                         | 2.  2\. Lav et standard EKG i amb.                                 |
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
+| ![](images/paste-2.png){width="105"} | Data        | Kvaliteten af data er ikke tilstrækkelig                | 1.Hold arme og hænder i ro\                                        |
+|                                      | fejl        |                                                         | 2. Fugt hænderne\                                                  |
+|                                      |             |                                                         | 3. Gentag måling. Dog ikke mere end 3 gange.\                      |
+|                                      |             |                                                         | ​4. Skift evt. elektroderne                                         |
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
+| ![](images/paste-2.png){width="105"} | Lavt        | Patienten puster ikke ud kraftigt nok under VM målingen | Gentag                                                             |
+|                                      | tryk        |                                                         | målingen. Dog ikke mere end 3 gange.                               |
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
+|                                      | Område fejl | Resultatet ligger udenfor det målbare område            | 1.Gentag                                                           |
+|                                      |             |                                                         | målingen. Dog ikke mere end 3 gange\                               |
+|                                      |             |                                                         | ​2.Lav et standard EKG i amb.                                       |
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
+|                                      |             |                                                         |                                                                    |
++--------------------------------------+-------------+---------------------------------------------------------+--------------------------------------------------------------------+
 
 ## Referencer
 
-![Hvordan man skal holde på Vagusapparatet.](images/paste-1.png)
+![Hvordan man skal holde på Vagusapparatet. ](images/paste-1.png)
 
-| 0 \| Ingen patologisk test \| Ingen kardiel autonom neuropati (KAN) \|
-
-\|-----\|-----------------\|---------------------------------\| \| 1 \| En\
-patologisk test \| Grænse-kardiel\
-autonom neuropati (KAN) \| \| 2 \| To\
-patologisk test \| Sikker\
-kardiel autonom neuropati (KAN) \| \| 3 \| Tre\
-patologisk test \| Sikker\
-kardiel autonom neuropati (KAN) \|
+| 0   | Ingen           
+       patologisk test  | Ingen                           
+                         kardiel autonom neuropati (KAN)  |
+|-----|-----------------|---------------------------------|
+| 1   | En              
+       patologisk test  | Grænse-kardiel                  
+                         autonom neuropati (KAN)          |
+| 2   | To              
+       patologisk test  | Sikker                          
+                         kardiel autonom neuropati (KAN)  |
+| 3   | Tre             
+       patologisk test  | Sikker                          
+                         kardiel autonom neuropati (KAN)  |
 
 +-----------------+-----------+-----------+-----------+-----------+-----------+-----------+
-|                 |           |           |           |           |           |           |
-+=================+===========+===========+===========+===========+===========+===========+
 | **Alder:**      | **20-29** | **30-39** | **40-49** | **50-59** | **60-69** | **70-79** |
 +-----------------+-----------+-----------+-----------+-----------+-----------+-----------+
 | **Test 1. HR**  | \<100     | \<100     | \<100     | \<100     | \<100     | \<100     |
