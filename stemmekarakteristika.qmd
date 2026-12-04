@@ -84,3 +84,5 @@ Manu er interesseret i at der bliver lavet en form for follow-up: \
 > 3.  A server to host the Steno Voice Data Tool.
 >
 > So my main question is: do we have server capacity within DP-Next to host the software? If not, I can ask whether we can host another project on our collaborator's server at AU.
+
+**Link til Manus Github repo: https://github.com/hulmanlab/Steno_Voice_Data_Tool**
