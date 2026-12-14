@@ -10,6 +10,7 @@ Fire af elektroderne er forbundet til hver sin ekstremitet (håndled og ankler),
 
 - Undersøgelsen udføres af projektpersonale, der er uddannet og autoriseret til at betjene ekg-apparatet.
 - Alle deltagere får foretaget et ekg ved visit 1.
+- Estimeret tidsforbrug: 10 minutter.
 
 ## Udstyr og forberedelse
 
@@ -58,7 +59,6 @@ Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. P
             Sort elektrode: Højre fod
 
             1.  I princippet kan ekstremitetselektroderne placeres overalt på arme og ben, men farvens placering er vigtigt. I tilfælde af amputationer, sættes elektroderne så langt ude/nede på ekstremiteterne som muligt, og overfor hinanden.
-            
 2.  Udførelse
     1.  Når der er godt signal til alle elektroder foretages optagelsen af ekg'et.
 3.  Afslutning
@@ -72,3 +72,4 @@ Patienten skal ligge næsten helt fladt på ryggen med armene ned langs siden. P
 ![](images/ekgpaste-5.png)
 
 ![](images/ekgpaste-4.png)
+
