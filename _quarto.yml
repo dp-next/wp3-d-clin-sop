@@ -20,9 +20,10 @@ book:
       chapters:
         - skabelon.qmd
         - udstyrsoversigt.qmd
-        - affoeringsproeve.qmd
+        - kontakt.qmd
         - blodtryk-puls.qmd
         - spytproeve.qmd
+        - autonomfunktion.qmd
         - cgm.qmd
         - blodproever.qmd
         - kropskomposition.qmd
@@ -31,6 +32,16 @@ book:
         - fibroscanning.qmd
         - ekg.qmd
         - dxa-scanning.qmd
+        - finger-tapping-test.qmd
+        - rejse-sætte-sig-test.qmd
+        - håndgrebsstyrke.qmd
+        - balancetest.qmd
+        - nerveledning.qmd
+        - vibrationsperceptionstærskel.qmd
+        - sensoriskfunktion.qmd
+        - accelerometri.qmd
+        - antropometri.qmd
+        - affoeringsproeve.qmd
   # appendices:
   #  - path/to/file.qmd
   tools:
