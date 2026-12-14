@@ -9,6 +9,7 @@ Transient elastografi/fibroscanning anvendes til at vurdere leverens generelle t
 - Undersøgelsen udføres af DP-Next personale der har gennemgået et relevant uddannelsesforløb i fibroscanning.
 - Alle deltagere får foretaget fibroscanning ved Visit 1.
 - Deltageren skal faste i 12 timer forud for undersøgelsen.
+- Estimeret tidsforbrug: 15 minutter
 
 ## Udstyr og forberedelse
 
@@ -25,7 +26,7 @@ Transient elastografi/fibroscanning anvendes til at vurdere leverens generelle t
 
 - Undersøgelsen udføres ikke ved graviditet.
 - Ved ascites kan undersøgelsen være teknisk umulig at gennemføre.
-- Mekanisk kolestase, aktiv leverinflammation, herunder ALAT/ASAT >3 gange øvre normalgrænse, og hepatisk kongestion kan medføre falsk forhøjet leverstivhed. Kendte forhold dokumenteres som forbehold ved fortolkning af resultatet.
+- Mekanisk kolestase, aktiv leverinflammation, herunder ALAT/ASAT \>3 gange øvre normalgrænse, og hepatisk kongestion kan medføre falsk forhøjet leverstivhed. Kendte forhold dokumenteres som forbehold ved fortolkning af resultatet.
 
 ## Data
 
@@ -37,15 +38,9 @@ Undersøgelsen genererer to parametre relateret til leverens sundhed:
 
 ## Instruktioner
 
-Forsøgsdeltageren skal faste i 12 timer forud for undersøgelsen.
-Fibroscanning anbefales udført efter mindst 3 timers faste.
-Ved kortere faste gennemføres undersøgelsen, og fastetiden registreres
-som en afvigelse. Der kan eventuelt aftales en ny scanning efter
-tilstrækkelig faste.
+Forsøgsdeltageren skal faste i 12 timer forud for undersøgelsen. Fibroscanning anbefales udført efter mindst 3 timers faste. Ved kortere faste gennemføres undersøgelsen, og fastetiden registreres som en afvigelse. Der kan eventuelt aftales en ny scanning efter tilstrækkelig faste.
 
-Scanningen udføres så vidt muligt før indtagelse af mad og
-glukoseopløsning ved OGTT. Deltageren instrueres i at undgå dyb
-inspiration. Målingerne foretages midt i inspiration.
+Scanningen udføres så vidt muligt før indtagelse af mad og glukoseopløsning ved OGTT. Deltageren instrueres i at undgå dyb inspiration. Målingerne foretages midt i inspiration.
 
 ## Procedure
 
@@ -94,12 +89,7 @@ inspiration. Målingerne foretages midt i inspiration.
             1.  Hvis prøvemålingen ikke er gyldig, rykkes lidt på proben og prøvemåling gentages, indtil den er gyldig.
 
         5.  Når proben er placeret korrekt med en valid prøvemåling, trykkes på pilen for at fortsætte til selve undersøgelsen.
-       5.  **Undersøgelsen**
-        1.  Udfør mindst 10 gyldige målinger ved samme målepunkt.
-        2.  Kontrollér, at IQR/median er <30 %, og at CAP har nået 100 %.
-        3.  Hvis kvalitetskravet ikke opfyldes, kontrolleres probevalg, placering og måleteknik, og en ny måleserie forsøges.
-        4.  Hvis kvalitetskravet fortsat ikke opfyldes, gemmes resultaterne med angivelse af antal gyldige målinger og IQR/median (%). Undersøgelsen markeres som havende utilstrækkelig målekvalitet.
-        5.  Alle måleserier bevares, også når kvalitetskravet ikke er opfyldt, så de kan identificeres og håndteres ved analysen.
+    5.  **Undersøgelsen** 1. Udfør mindst 10 gyldige målinger ved samme målepunkt. 2. Kontrollér, at IQR/median er \<30 %, og at CAP har nået 100 %. 3. Hvis kvalitetskravet ikke opfyldes, kontrolleres probevalg, placering og måleteknik, og en ny måleserie forsøges. 4. Hvis kvalitetskravet fortsat ikke opfyldes, gemmes resultaterne med angivelse af antal gyldige målinger og IQR/median (%). Undersøgelsen markeres som havende utilstrækkelig målekvalitet. 5. Alle måleserier bevares, også når kvalitetskravet ikke er opfyldt, så de kan identificeres og håndteres ved analysen.
     6.  **Afslutning**
         1.  Tryk på firkanten nederst i højre hjørne for at afslutte og gemme scanningen.
         2.  Lad deltageren selv fjerne gel med en papirserviet og bed dem rejse sig fra lejet.
@@ -129,9 +119,7 @@ Følgende dokumenteres i REDCap:
 - Afvigelser fra fastekravet og øvrige forhold med betydning for målingen.
 - Om kvalitetskravet er opfyldt.
 
-Resultater bevares også ved utilstrækkelig målekvalitet.
-Ved henvisning dokumenteres årsagen, modtagende afdeling og
-informationen til deltageren.
+Resultater bevares også ved utilstrækkelig målekvalitet. Ved henvisning dokumenteres årsagen, modtagende afdeling og informationen til deltageren.
 
 ## Afvigelser og fejl
 
@@ -142,15 +130,11 @@ informationen til deltageren.
 
 ### Klinisk relevante fund
 
-- Ved valid median leverstivhed >12 kPa henvises deltageren til yderligere udredning ved relevant hepatologisk afdeling med henblik på mindst biokemisk leverudredning for andre mulige årsager til leverfibrose.
-- Ved valid median leverstivhed ≥10 kPa henvises deltageren til relevant hepatologisk afdeling med henblik på gentaget fibroscanning inden for 6 måneder. Ved værdier >12 kPa indgår kontrolscanningen i den videre udredning.
+- Ved valid median leverstivhed \>12 kPa henvises deltageren til yderligere udredning ved relevant hepatologisk afdeling med henblik på mindst biokemisk leverudredning for andre mulige årsager til leverfibrose.
+- Ved valid median leverstivhed ≥10 kPa henvises deltageren til relevant hepatologisk afdeling med henblik på gentaget fibroscanning inden for 6 måneder. Ved værdier \>12 kPa indgår kontrolscanningen i den videre udredning.
 - Deltageren informeres om resultatet og henvisningen.
 
 ## Referencer
 
-- Leverstivhedsmåling/FibroScan. Esbjerg og Grindsted Sygehus.
-  Dokument-ID 638814, version 1.2, udgivet 11.02.2025.
-  <https://infonet.regionsyddanmark.dk/D4Doc/book/RSDVdokument.asp?DokID=638814>
-- Hepatologisk rådgivning vedrørende LightBAR fra Charlotte
-  Wilhelmina Wernberg efter drøftelse med Mette Enok Munk Lauridsen,
-  jf. mailkorrespondance.
+- Leverstivhedsmåling/FibroScan. Esbjerg og Grindsted Sygehus. Dokument-ID 638814, version 1.2, udgivet 11.02.2025. <https://infonet.regionsyddanmark.dk/D4Doc/book/RSDVdokument.asp?DokID=638814>
+- Hepatologisk rådgivning vedrørende LightBAR fra Charlotte Wilhelmina Wernberg efter drøftelse med Mette Enok Munk Lauridsen, jf. mailkorrespondance.
